@@ -1,0 +1,13 @@
+# GNS3 & Network Images
+*.bin
+*.image
+*.qcow2
+*.vmdk
+
+# GNS3 runtime files
+images/
+ios/
+gns3/compute/*
+
+# Logs & temp
+*.log
